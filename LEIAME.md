@@ -1,9 +1,10 @@
-# Site VECTRIUM · V1
+# Site VECTRIUM · V2 (ainda não publicada)
 
 Site estático (HTML, CSS e JS, sem build) para **www.vectrium.com.br**, no GitHub Pages.
 
 ## Estrutura
-- `index.html`: página única (Início, Números, Sobre, Serviços, Para quem, Resultados, Jornada, Formação, Contato)
+- `index.html`: página inicial em formato de cartão (`css/cartao.css`, `js/cartao.js`, `assets/cartao/`)
+- `jornada.html`: site completo (Início, Números, Sobre, Serviços, Para quem, Resultados, Jornada, Formação, Contato), aberto pelo botão "Jornada Profissional"
 - `css/style.css`: tema escuro com as cores da marca (teal #12A19B, ouro #C0920B)
 - `js/main.js`: menu no celular, animações, contadores e ampliação das fotos
 - `assets/img/`: logo para fundo escuro, foto, favicons e a imagem de compartilhamento `og-vectrium.jpg` (1200×630)

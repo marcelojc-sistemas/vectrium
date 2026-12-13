@@ -357,7 +357,8 @@ h1 { font-size: clamp(2rem, 4.6vw, 3.35rem); font-weight: 800; letter-spacing: -
 @media (max-width: 600px) { .ideias { grid-template-columns: 1fr; } .lightbox__nav { width: 42px; height: 42px; } }
 /* ── texto justificado ── */
 .hero__lead, .secao__lead, .sobre p, .card p, .caso p:not(.caso__tag), .marco p:not(.marco__ano),
-.ideia p:not(.caso__tag), .citacao p, .contato .secao__lead {
+.ideia p:not(.caso__tag), .citacao p, .contato .secao__lead,
+.publico p, .publicacao p:not(.publicacao__ref):not(.caso__tag), .ra p {
   text-align: justify; text-justify: inter-word; hyphens: manual; -webkit-hyphens: manual; overflow-wrap: normal; word-break: normal;
 }
 
@@ -385,7 +386,8 @@ h1 { font-size: clamp(2rem, 4.6vw, 3.35rem); font-weight: 800; letter-spacing: -
 /* ── celular: texto alinhado à esquerda ── */
 @media (max-width: 600px) {
   .hero__lead, .secao__lead, .sobre p, .card p, .caso p:not(.caso__tag), .marco p:not(.marco__ano),
-  .ideia p:not(.caso__tag), .citacao p, .contato .secao__lead { text-align: left; }
+  .ideia p:not(.caso__tag), .citacao p, .contato .secao__lead,
+  .publico p, .publicacao p:not(.publicacao__ref):not(.caso__tag), .ra p { text-align: left; }
 }
 
 /* ── ajustes de responsividade ── */
@@ -487,3 +489,6 @@ body.pagina main > section:first-child { padding-top: 140px; }
 
 /* menu com dez itens: cabe na mesma coluna do conteúdo */
 @media (min-width: 1241px) { .topo__in { gap: 20px; } .menu { gap: clamp(11px, 1.05vw, 16px); } .menu a:not(.btn) { font-size: .85rem; } .menu .btn { padding-inline: 14px 15px; } }
+
+/* palavras compostas não quebram no hífen */
+.nw { white-space: nowrap; }

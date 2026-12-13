@@ -11,6 +11,7 @@ Site estático (HTML, CSS e JS, sem build) para **www.vectrium.com.br**, no GitH
 - `js/main.js`: menu no celular, animações, contadores e ampliação das fotos
 - `assets/img/`: logo para fundo escuro, foto, favicons e a imagem de compartilhamento `og-vectrium.jpg` (1200×630)
 - `fotos/jornada/`: fotos da seção Jornada (ver o LEIAME da pasta)
+- `galeria.html`: página "Fotos", com as fotos da jornada por fase
 - `CNAME`, `robots.txt`, `sitemap.xml`, `404.html`: arquivos de publicação
 
 ## Ver no computador
